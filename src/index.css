@@ -1,0 +1,124 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Simurg et Zal Design System - Inspired by the logo's colors and spiritual themes */
+
+@layer base {
+  :root {
+    /* Base colors from the logo */
+    --background: 45 25% 96%;          /* Warm cream from logo background */
+    --foreground: 170 45% 15%;         /* Deep teal for main text */
+
+    --card: 45 35% 98%;                /* Slightly warmer white for cards */
+    --card-foreground: 170 45% 15%;
+
+    --popover: 45 35% 98%;
+    --popover-foreground: 170 45% 15%;
+
+    /* Primary: Deep teal from the phoenix */
+    --primary: 170 45% 25%;            /* Rich teal from phoenix */
+    --primary-foreground: 45 25% 96%;
+
+    /* Secondary: Warm cream tones */
+    --secondary: 45 15% 90%;           /* Soft cream */
+    --secondary-foreground: 170 45% 25%;
+
+    --muted: 45 15% 92%;               /* Very light cream */
+    --muted-foreground: 170 25% 45%;
+
+    /* Accent: Golden tones from sun rays */
+    --accent: 35 55% 65%;              /* Warm gold from sun */
+    --accent-foreground: 170 45% 15%;
+
+    --destructive: 0 75% 55%;
+    --destructive-foreground: 45 25% 96%;
+
+    --border: 45 20% 85%;              /* Subtle cream border */
+    --input: 45 25% 88%;
+    --ring: 170 45% 25%;               /* Teal focus ring */
+
+    /* Custom tokens for Islamic design */
+    --gold: 35 55% 65%;                /* Logo gold */
+    --gold-light: 35 45% 75%;
+    --teal: 170 45% 25%;               /* Logo teal */
+    --teal-light: 170 35% 35%;
+    --cream: 45 25% 96%;               /* Logo cream */
+    --cream-dark: 45 20% 85%;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(var(--teal)), hsl(var(--teal-light)));
+    --gradient-gold: linear-gradient(135deg, hsl(var(--gold)), hsl(var(--gold-light)));
+    --gradient-subtle: linear-gradient(180deg, hsl(var(--cream)), hsl(var(--background)));
+
+    /* Shadows with teal glow */
+    --shadow-elegant: 0 10px 30px -10px hsl(var(--teal) / 0.15);
+    --shadow-gold: 0 5px 20px -5px hsl(var(--gold) / 0.25);
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 210 40% 98%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 212.7 26.8% 83.9%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
